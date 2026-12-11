@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>My Projects</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+    <link rel="stylesheet" href="styles.css">
+
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+</head>
+
+<body>
+
+<nav class="navbar navbar-inverse">
+    <div class="container-fluid">
+
+        <div class="navbar-header">
+            <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#myNavbar">
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+            </button>
+
+            <a class="navbar-brand" href="index.html">My Bootstrap Website</a>
+        </div>
+
+        <div class="collapse navbar-collapse" id="myNavbar">
+            <ul class="nav navbar-nav">
+                <li><a href="index.html">Home</a></li>
+                <li class="dropdown active">
+                    <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">
+                        Pages <span class="caret"></span>
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a href="about.html">About</a></li>
+                        <li class="active"><a href="projects.html">Projects</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </div>
+
+    </div>
+</nav>
+
+<div class="container-fluid text-center">
+    <div class="row content">
+
+        <div class="col-sm-2 sidenav">
+            <h4>Explore</h4>
+            <p><a href="index.html">Home</a></p>
+            <p><a href="about.html">About Me</a></p>
+        </div>
+
+        <main class="col-sm-8 text-left">
+            <h1>My Projects</h1>
+            <hr>
+
+            <h3>My Website Projects</h3>
+
+            <p>
+                Below are some of the projects I have worked on during this class.
+            </p>
+
+            <h3>1. Five Page Website</h3>
+            <p>
+                This project involved creating a website with five different pages. My website focuses on MMA and some of my favorite fighters. Made with HTML and CSS.
+            </p>
+            <p><a href="5pagewebsite/home.html">Visit Five Page Website</a></p>
+
+            <h3>2. Bootstrap Website</h3>
+            <p>
+                For this project, I created a basic website using Bootstrap which you are currently on. Made with HTML, CSS, and Bootstrap.
+            </p>
+
+            <h3>3. Image Examples</h3>
+            <p>
+                This project focused on using images in website design. I used images to show my favorite fighters. Made with HTML and CSS.
+            </p>
+            <p><a href="5pagewebsite/fighters.html">View Image Examples</a></p>
+
+            <h3>4. New Feature: Dropdown Menu</h3>
+            <p>
+                I created a dropdown navigation menu. This feature allows people to hover over a part of the menu to see more pages. Made with HTML, CSS, and Bootstrap.
+            </p>
+        </main>
+
+        <aside class="col-sm-2 sidenav">
+            <div class="well">
+                <h4>Projects</h4>
+                <p>A collection of my website projects created during this class.</p>
+            </div>
+        </aside>
+
+    </div>
+</div>
+
+</body>
+</html>

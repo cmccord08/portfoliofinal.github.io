@@ -1,0 +1,49 @@
+
+/* Navigation bar */
+.navbar {
+    margin-bottom: 0;
+    border-radius: 0;
+}
+
+@media screen and (min-width: 768px) {
+    .navbar-inverse .navbar-nav > .dropdown:hover > .dropdown-menu,
+    .navbar-inverse .navbar-nav > .dropdown:focus-within > .dropdown-menu {
+        display: block;
+    }
+}
+
+/* Main content area */
+.row.content {
+    min-height: 450px;
+}
+
+/* Sidebars */
+.sidenav {
+    padding-top: 20px;
+    background-color: #f1f1f1;
+    min-height: 450px;
+}
+
+/* Sidebar boxes */
+.well {
+    margin-top: 15px;
+}
+
+/* Footer */
+footer {
+    background-color: #555;
+    color: white;
+    padding: 15px;
+}
+
+/* Changes for smaller screens */
+@media screen and (max-width: 767px) {
+    .sidenav {
+        min-height: auto;
+        padding: 15px;
+    }
+
+    .row.content {
+        min-height: auto;
+    }
+}
